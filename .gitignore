@@ -1,1 +1,6 @@
 *.o
+*.obj
+
+a.out
+*.out
+*.exe
